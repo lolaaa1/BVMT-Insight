@@ -2,7 +2,7 @@
 
 Moteur RAG hybride pour interroger les publications financières des sociétés cotées à la Bourse de Tunis, avec réponses en streaming et citations (document, exercice, page).
 
-> Projet fédérateur AI-BD_BI (M2) — **état actuel : Séance 2 terminée** (ingestion + base vectorielle).
+> Projet fédérateur AI-BD_BI (M2) — moteur RAG hybride pour les publications financières.
 
 ## Équipe & rôles
 | Membre | Rôle | Périmètre dans le dépôt |
@@ -29,12 +29,12 @@ rag/        briques réutilisables : parsing, chunking, payload, embeddings, vec
 scripts/    ingest.py (indexation), search_test.py (Top-k), benchmark_chunking.py
 tests/      tests unitaires (sans modèle ni Qdrant)
 data/raw/   corpus (non versionné) · data/eval/ questions de test
-backend/    API FastAPI (Séance 4) · frontend/ interface (Séance 5)
+backend/    API FastAPI · frontend/ interface utilisateur
 docs/       démarche, composants, workflow Git, cadrage, backlog, pitch
 ```
 
 ## Documentation
-- [`docs/DEMARCHE.md`](docs/DEMARCHE.md) : la démarche, séance par séance
+- [`docs/DEMARCHE.md`](docs/DEMARCHE.md) : la démarche du projet
 - [`docs/COMPOSANTS_ET_CODE.md`](docs/COMPOSANTS_ET_CODE.md) : explication des composants et du code
 - [`docs/GIT_WORKFLOW.md`](docs/GIT_WORKFLOW.md) : branches, commits, revues, premier push
 - [`docs/fiche_cadrage_projet.md`](docs/fiche_cadrage_projet.md) · [`docs/matrice_moscow_backlog.md`](docs/matrice_moscow_backlog.md) · [`docs/choix_vector_db.md`](docs/choix_vector_db.md) · [`docs/benchmark_chunking.md`](docs/benchmark_chunking.md)

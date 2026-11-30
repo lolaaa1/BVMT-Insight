@@ -7,10 +7,10 @@
 
 - **Nom du Projet :** `BVMT-Insight`
 - **Membres de l'Équipe :**
-  1. *[Nom Prénom — Lead Data / Retrieval]*
-  2. *[Nom Prénom — Lead Backend / MLOps]*
-  3. *[Nom Prénom — Lead Frontend / Infra]* (si trinôme)
-- **Dépôt GitHub :** `https://github.com/<organisation>/bvmt-insight`
+  1. Wissal Ait Brahim — Lead Data / Retrieval
+  2. Nour Al Amal Torkhani — Lead Backend / MLOps
+  3. Tayssir Amira — Lead Frontend
+- **Dépôt GitHub :** `https://github.com/lolaaa1/BVMT-Insight`
 - **Branche principale :** `main` (protégée) — branches `feature/*`, Conventional Commits
 
 ---
@@ -30,10 +30,10 @@ Interface de recherche augmentée en streaming qui répond à une question finan
 ### 3. Données & Volumétrie
 
 - **Format des sources :** `[x] PDF multi-colonnes` `[ ] JSON/CSV` `[ ] Tables SQL` `[ ] Markdown` `[x] Images/Scans` (une partie des PDF est scannée → OCR)
-- **Volumétrie initiale (PoC S1–S3) :** ~40 documents (≈ 8 sociétés × 5 exercices) → ≈ 10 000 chunks
+- **Volumétrie initiale du PoC :** ~40 documents (≈ 8 sociétés × 5 exercices) → ≈ 10 000 chunks
 - **Volumétrie cible (production) :** ≈ 600 documents → ≈ 500 000 chunks
 - **Fréquence de mise à jour :** `[x] Batch quotidien` `[ ] Temps réel` `[ ] Statique` (détection des nouvelles publications)
-- **Hypothèse à valider :** disponibilité et conditions d'usage des PDF publics (sites des sociétés, BVMT, CMF) — à vérifier avant S2.
+- **Hypothèse à valider :** disponibilité et conditions d'usage des PDF publics (sites des sociétés, BVMT, CMF).
 
 ---
 
@@ -66,7 +66,7 @@ Interface de recherche augmentée en streaming qui répond à une question finan
 | **TTFT** | Premier token en streaming | < 800 ms |
 | **Latence E2E P95** | Complétion totale | < 3,5 s |
 
-*Valeurs = hypothèses de départ, à recalibrer sur le premier benchmark (S3).*
+*Valeurs = hypothèses de départ, à recalibrer sur le premier benchmark.*
 
 ---
 

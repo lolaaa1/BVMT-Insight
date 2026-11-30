@@ -7,6 +7,8 @@ from rag.payload import build_payload, category_from_path, parse_filename, point
 def test_parse_filename():
     assert parse_filename("STB_2023") == ("stb", 2023)
     assert parse_filename("rapport") == ("rapport", None)
+    assert parse_filename("rapport_annuel") == ("unknown", None)
+    assert parse_filename("rapport_annuel_2023") == ("unknown", 2023)
 
 
 def test_category_from_path():
@@ -22,6 +24,8 @@ def test_payload_has_mandatory_fields():
     for key in ("doc_id", "source", "page", "category", "content"):
         assert key in payload
     assert payload["page"] == 4 and payload["exercice"] == 2023
+    assert payload["lang"] == "unknown"
+    assert payload["extraction_mode"] == "native"
 
 
 def test_point_id_is_deterministic():

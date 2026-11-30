@@ -7,14 +7,20 @@ from rag.chunking import Chunk
 
 _NAME_RE = re.compile(r"^(?P<societe>.+)_(?P<exercice>\d{4})$")
 _NAMESPACE = uuid.UUID("6f1f6a52-6c0e-4b52-9d7a-2a6a1c8b5e11")
+_GENERIC_STEMS = {"rapport_annuel", "etats_financiers"}
 
 
 def parse_filename(stem: str) -> tuple[str, int | None]:
-    """'stb_2023' -> ('stb', 2023) ; sinon (stem, None)."""
+    """Extrait société/exercice sans interpréter un nom de catégorie comme une société."""
     match = _NAME_RE.match(stem)
     if not match:
+        if stem.lower() in _GENERIC_STEMS:
+            return "unknown", None
         return stem, None
-    return match["societe"].lower(), int(match["exercice"])
+    societe = match["societe"].lower()
+    if societe in _GENERIC_STEMS:
+        return "unknown", int(match["exercice"])
+    return societe, int(match["exercice"])
 
 
 def category_from_path(path: Path, raw_root: Path) -> str:
@@ -42,4 +48,6 @@ def build_payload(path: Path, raw_root: Path, chunk: Chunk) -> dict:
         "chunk_type": chunk.chunk_type,
         "chunk_index": chunk.chunk_index,
         "parent_content": chunk.parent_text,
+        "lang": chunk.lang,
+        "extraction_mode": chunk.extraction_mode,
     }

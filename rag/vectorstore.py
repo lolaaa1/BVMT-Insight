@@ -6,7 +6,14 @@ from qdrant_client.http import models as qm
 
 logger = logging.getLogger(__name__)
 
-KEYWORD_FIELDS = ["societe", "category", "doc_id", "chunk_type"]
+KEYWORD_FIELDS = [
+    "societe",
+    "category",
+    "doc_id",
+    "chunk_type",
+    "lang",
+    "extraction_mode",
+]
 INTEGER_FIELDS = ["exercice", "page"]
 
 

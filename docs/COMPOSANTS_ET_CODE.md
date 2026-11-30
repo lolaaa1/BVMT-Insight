@@ -27,10 +27,10 @@ data/raw/<categorie>/<societe>_<annee>.pdf
 - **`scripts/ingest.py`** : orchestre tout, de façon asynchrone.
 
 ## 3. Retrieval (rôle Retrieval — Wissal)
-- **`rag/parsing.py`** : `pdfplumber` extrait le texte et les tableaux de chaque page ; les tableaux sont convertis en Markdown (`table_to_markdown`). Les `.txt/.md` sont aussi acceptés.
+- **`rag/parsing.py`** : `pdfplumber` extrait le texte et les tableaux de chaque page ; les pages pauvres en texte passent par PDFium + Tesseract (français/arabe). Le texte arabe est normalisé et une inversion RTL n'est corrigée qu'en présence d'indices lexicaux ; chaque page reçoit `lang` et `extraction_mode`. Les `.txt/.md` sont aussi acceptés.
 - **`rag/chunking.py`** : `split_words(text, size, overlap)` = fenêtre glissante en mots. `build_chunks` crée pour chaque page des parents (512 mots), les découpe en enfants (128 mots, recouvrement 16) ; chaque tableau devient un chunk unique. Seul l'**enfant** est vectorisé ; le **parent** est stocké dans le payload (`parent_content`) pour être donné au LLM.
 - **`rag/payload.py`** : `parse_filename("stb_2023")` → société + exercice ; la catégorie vient du sous-dossier ; `point_id` = uuid5 déterministe.
-- **`rag/embeddings.py`** : charge `BAAI/bge-m3` (1024 dimensions, multilingue FR/AR) une seule fois ; vecteurs normalisés, donc Cosine = produit scalaire.
+- **`rag/embeddings.py`** : charge SentenceTransformer à la demande ; le modèle par défaut est `paraphrase-multilingual-MiniLM-L12-v2`, configurable via `EMBEDDING_MODEL_NAME`. La dimension est lue du modèle et les vecteurs sont normalisés.
 - **`scripts/search_test.py`** : embedding de la question → `client.search` avec filtre optionnel (`--societe`, `--exercice`, `--category`) → affichage du rang, score, source, page, extrait.
 - **`scripts/benchmark_chunking.py`** : compare deux collections (deux tailles de chunk) sur `data/eval/questions.jsonl` avec Hit@5 et MRR.
 
@@ -40,14 +40,16 @@ data/raw/<categorie>/<societe>_<annee>.pdf
   "doc_id": "stb_2023", "source": "stb_2023.pdf", "page": 45,
   "category": "rapport_annuel", "content": "<texte de l'enfant>",
   "societe": "stb", "exercice": 2023, "chunk_type": "text",
-  "chunk_index": 118, "parent_content": "<bloc parent de 512 mots>"
+  "chunk_index": 118, "parent_content": "<bloc parent de 512 mots>",
+  "lang": "fr", "extraction_mode": "native"
 }
 ```
 
-## 5. Ce qui reste à construire
-- `backend/` (Séance 4) : endpoints FastAPI, schémas Pydantic v2, streaming SSE, modèles SQLAlchemy.
-- `frontend/` (Séance 5) : fenêtre de chat en streaming, Source Drawer affichant le chunk cité et son score.
-- Retrieval hybride + reranker (Séance 3) dans `rag/`.
+## 5. État d'avancement et reste à construire
+- **Implémenté :** parsing, chunking parent-document, tableaux dédiés, payload, embeddings, ingestion Qdrant, recherche dense, BM25, fusion RRF et reranker.
+- **PoC hybride disponible :** `app/services/rag_engine.py`, `rag/retrieval.py`, `rag/reranker.py` et `rag_hybrid_poc.py`.
+- **À construire :** `backend/` doit exposer les endpoints FastAPI, les schémas Pydantic v2 et le streaming SSE.
+- **À construire :** `frontend/` doit fournir la fenêtre de chat, les états idle/loading/error et le Source Drawer.
 
 ## 6. Questions probables en démo H3
 - **Pourquoi HNSW ?** Graphe multicouche : recherche approchée en O(log n) au lieu d'un balayage complet ; `m` = liens par nœud, `ef_construct` = précision à la construction.

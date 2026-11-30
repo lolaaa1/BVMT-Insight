@@ -23,8 +23,8 @@ Exemples : `feat(ingest): upsert asynchrone par lots de 64` · `fix(chunking): o
 git init -b main
 git add .
 git status                  # vérifier : aucun .env, aucun PDF
-git commit -m "chore: initial commit — cadrage S1 + ingestion S2"
-git remote add origin https://github.com/<organisation>/bvmt-insight.git
+git commit -m "chore: initial commit — cadrage et ingestion"
+git remote add origin https://github.com/lolaaa1/BVMT-Insight.git
 git push -u origin main
 git checkout -b develop && git push -u origin develop
 ```

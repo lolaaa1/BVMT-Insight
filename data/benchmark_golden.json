@@ -1,0 +1,290 @@
+[
+  {
+    "id": "g01",
+    "question": "Quel est le résultat net de la banque en 2023 par rapport à 2022 ?",
+    "ground_truth": "Le résultat net passe de 299,7 MD en 2022 à 331,4 MD en 2023.",
+    "answer_snippet": "Le Résultat Net passe de 299,7MD en 2022 à 331,4MD en 2023",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      31
+    ],
+    "reference_contexts": [
+      " 2.5.2 produit net bancaire le produit net bancaire enregistre une augmentation annuelle moyenne de 9,9% au cours des cinq dernieres annees pour s'etablir a 1396,9md a fin 2023. evolution du produit net bancaire (en md) 956,9 940,8 1 015,5 1 267,1 1 396,9 2019 2020 2021 2022 2023 2.5.3 resultat net le resultat net passe de 299,7md en 2022 a 331,4md en 2023. evolution du resultat net (en md) 333,0 281,8 266,8 299,7 331,4 2019 2020 2021 2022 2023"
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g02",
+    "question": "Quel est le coefficient d'exploitation en 2023 ?",
+    "ground_truth": "Le coefficient d'exploitation s'établit à 40,4% contre 39,2% en 2022.",
+    "answer_snippet": "coefficient d’exploitation s’est établit à 40,4% contre 39,2% en 2022",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      28
+    ],
+    "reference_contexts": [
+      "enregistrent une evolution maitrisee de 13,6% de l'annee 2023, en hausse de 10,6% par rapport a s'etablissant a 564,3 md. l'exercice ecoule (299,7md). evolution des frais evolution du resultat d'exploitation (en md) net (en md) 496,9 564,3 299,7 331,4 2022 2023 2022 2023 suite a cette evolution, le coefficient d'exploitation s'est etablit a 40,4% contre 39,2% en 2022."
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g03",
+    "question": "Quel est le ratio LCR de la banque ?",
+    "ground_truth": "Le ratio LCR est de 547,5%.",
+    "answer_snippet": "LCR de 547,5%",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      8
+    ],
+    "reference_contexts": [
+      " et des outils digitaux en constante 0,3 point par rapport a 2022; evolution. c'est ainsi que la banque a realise en 2023 des avancees remarquables au niveau de • un ratio credits / depots de 86,4% ; son programme de transformation digitale ; un programme qui commence a porter ses fruits • un ratio lcr de 547,5% ; particulierement en termes d'engagement client et d'innovation produit. • un taux de cdl a 6,8%, en hausse de 1,3 points par rapport a 2022 ; • une dimension financiere et operationnelle qui vise le developpement des activites financieres et • un taux de couverture des provisions de 71,7%, en des"
+    ],
+    "lang": "fr",
+    "trap": true,
+    "validated": false
+  },
+  {
+    "id": "g04",
+    "question": "Quel est le taux de CDL en 2023 ?",
+    "ground_truth": "Le taux de CDL est de 6,8%, en hausse de 1,3 points par rapport à 2022.",
+    "answer_snippet": "taux de CDL à 6,8%",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      8
+    ],
+    "reference_contexts": [
+      " la banque a realise en 2023 des avancees remarquables au niveau de • un ratio credits / depots de 86,4% ; son programme de transformation digitale ; un programme qui commence a porter ses fruits • un ratio lcr de 547,5% ; particulierement en termes d'engagement client et d'innovation produit. • un taux de cdl a 6,8%, en hausse de 1,3 points par rapport a 2022 ; • une dimension financiere et operationnelle qui vise le developpement des activites financieres et • un taux de couverture des provisions de 71,7%, en des synergies entre filiales afin de consolider notre legere amelioration de 0,2 point par rapport a "
+    ],
+    "lang": "fr",
+    "trap": true,
+    "validated": false
+  },
+  {
+    "id": "g05",
+    "question": "Quel est le ratio sensibilité / MNI ?",
+    "ground_truth": "Le ratio sensibilité / MNI est de 11,4%.",
+    "answer_snippet": "ratio sensibilité / MNI de 11,4%",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      112
+    ],
+    "reference_contexts": [
+      "112 - rapport sur la gestion de la banque exercice 2023 - chapitre 10 sensibilite mni tnd : - le risque de liquidite : au 31/12/2023, la sensibilite mni, est de l'ordre de au 31/12/2023, la biat affiche un ratio de liquidite lcr 92,5 md avec un ratio sensibilite / mni de 11,4%, de 548%. sur la base des orientations 2024, l'objectif c'est de depuis aout 2021, le niveau du ratio lcr est reduire la sensibilite a un niveau de 86,8 md avec largement superieur a la limite inferieure exigee par ratio sensibilite / mni de 10%. la bct (100%). 800,00% 754% 669% 700,00% 600,00% 577"
+    ],
+    "lang": "fr",
+    "trap": true,
+    "validated": false
+  },
+  {
+    "id": "g06",
+    "question": "Quel est le ratio de solvabilité de la banque en 2023 ?",
+    "ground_truth": "Le ratio de solvabilité est de 15,9 %.",
+    "answer_snippet": "ratio de solvabilité de 15,9 %",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      8
+    ],
+    "reference_contexts": [
+      "esse en 2022 ; de la banque, d'evoluer dans un environnement motivant et propice a la performance ; • un coefficient d'exploitation de 40,4% en hausse de 1,2 points par rapport a 2022 ; • une dimension systeme d'information qui offre aux collaborateurs et a la clientele les meilleurs outils de • un ratio de solvabilite de 15,9 % en amelioration de travail a la pointe, et des outils digitaux en constante 0,3 point par rapport a 2022; evolution. c'est ainsi que la banque a realise en 2023 des avancees remarquables au niveau de • un ratio credits / depots de 86,4% ; son programme de transformation digitale ; un programme qui "
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g07",
+    "question": "À combien s'élève le total bilan à fin décembre 2023 ?",
+    "ground_truth": "Le total bilan totalise 22 945 MD à fin décembre 2023.",
+    "answer_snippet": "total bilan totalise 22 945MD",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      29
+    ],
+    "reference_contexts": [
+      "chapitre 2 - rapport sur la gestion de la banque exercice 2023 - 29 = capitaux propres = total bilan les capitaux propres relatifs a l'exercice 2023 a fin decembre 2023, le total bilan totalise 22 945md s'etablissent a 2 082 md contre 1 957 md en 2022, soit contre 21 115md en 2022, soit un accroissement de une progression de 6,4%. 8,7%. evolution des capitaux evolution du total bilan propres (en md) (en md) 1 957 2 082 21 115 22 945 2022 2023 2022 2023"
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g08",
+    "question": "Quel est le montant des capitaux propres en 2023 ?",
+    "ground_truth": "Les capitaux propres s'établissent à 2 082 MD contre 1 957 MD en 2022.",
+    "answer_snippet": "2 082 MD contre 1 957 MD en 2022",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      29
+    ],
+    "reference_contexts": [
+      "chapitre 2 - rapport sur la gestion de la banque exercice 2023 - 29 = capitaux propres = total bilan les capitaux propres relatifs a l'exercice 2023 a fin decembre 2023, le total bilan totalise 22 945md s'etablissent a 2 082 md contre 1 957 md en 2022, soit contre 21 115md en 2022, soit un accroissement de une progression de 6,4%. 8,7%. evolution des capitaux evolution du total bilan propres (en md) (en md) 1 957 2 082 21 115 22 945 2022 2023 2022 2023"
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g09",
+    "question": "Quel est l'effectif de la banque au 31/12/2023 ?",
+    "ground_truth": "L'effectif s'est établi à 2 130 personnes.",
+    "answer_snippet": "l’effectif s’est établi à 2 130 personnes",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      99
+    ],
+    "reference_contexts": [
+      "chapitre 9 - rapport sur la gestion de la banque exercice 2023 - 99 9.1 indicateurs rh 9.1.1 evolution des effectifs 9.1.2 physionomie des effectifs au 31/12/2023, l'effectif s'est etabli a 2 130 personnes. en 2023, la repartition hommes-femmes est respectivement de 56% et 44% le ratio de productivite (effectif global/nombre d'agences) est de 10,44 en 2023 contre 9,63 en 2022. il est a signaler que l'effectif commercial a augmente physionomie des effectifs de 63 personnes en passant de 872 personnes "
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g10",
+    "question": "Quel est le dividende par action distribué ?",
+    "ground_truth": "Le dividende par action est de 6,000 dinars (contre 5,800 l'année précédente).",
+    "answer_snippet": "Dividende par action (en dinars) 6,000 5,800",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      87
+    ],
+    "reference_contexts": [
+      "mbre d'actions 35 700 000 35 700 000 * en millions de dinars 178,5 178,5 cours plus haut/ plus bas (en dinars) 99,990/85,2 89,95/ 57,80 cours de cloture (en dinars) 91,9 88,0 benefice consolide par action (en dinars) 10,045 8,751 p.e.r (cours de cloture / benefice consolide par action) 9,149 10,056 dividende par action (en dinars) 6,000 5,800 capitalisation boursiere (en md) 3 280,8 3 141,6"
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g11",
+    "question": "Quel est le montant des dépôts de la banque ?",
+    "ground_truth": "Les dépôts atteignent 18 802 millions de dinars.",
+    "answer_snippet": "dépôts atteignant 18 802 millions de dinars",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      5
+    ],
+    "reference_contexts": [
+      "esultats ont ete rendus possibles grace a une politique prudente de gestion des risques, une gouvernance saine et visionnaire, ainsi qu'a l'engagement et l'expertise de ses collaborateurs. la banque a consolide son positionnement avec un produit net bancaire (pnb) de 1 397 millions de dinars et des depots atteignant 18 802 millions de dinars. les credits nets se sont eleves a 12 442 millions de dinars, incluant 3 979 millions de dinars pour les particuliers et 3 800 millions de dinars pour l'investissement des entreprises. en 2023, grace a une strategie commerciale specialisee par segment de clientele, la biat a pu continuer a accompag"
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g12",
+    "question": "Quel est le montant des crédits nets ?",
+    "ground_truth": "Les crédits nets s'élèvent à 12 442 millions de dinars.",
+    "answer_snippet": "crédits nets se sont élevés à 12 442 millions de dinars",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      5
+    ],
+    "reference_contexts": [
+      "itique prudente de gestion des risques, une gouvernance saine et visionnaire, ainsi qu'a l'engagement et l'expertise de ses collaborateurs. la banque a consolide son positionnement avec un produit net bancaire (pnb) de 1 397 millions de dinars et des depots atteignant 18 802 millions de dinars. les credits nets se sont eleves a 12 442 millions de dinars, incluant 3 979 millions de dinars pour les particuliers et 3 800 millions de dinars pour l'investissement des entreprises. en 2023, grace a une strategie commerciale specialisee par segment de clientele, la biat a pu continuer a accompagner plus de 930 000 clients, renforcant ainsi leur confiance."
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g13",
+    "question": "Quel est le résultat net consolidé du groupe ?",
+    "ground_truth": "Le résultat net consolidé est de 358,6 MD.",
+    "answer_snippet": "résultat net consolidé de 358,6MD",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      8
+    ],
+    "reference_contexts": [
+      "8 - rapport annuel 2023 - mot du directeur general la charge du risque a baisse de 13,0% a 254,6md • un total bilan consolide de 23,7 milliards de dinars, (contre une hausse de +40,9% en 2022). en progression de 9,4% par rapport a 2022 ; compte tenu des elements precites, le resultat net • un resultat net consolide de 358,6md, en evolution de la banque a augmente de 31,8md ou +10,6% pour de 14,8% par rapport a 2022. atteindre 331,4md. ces realisations sont aussi le fruit d'une vision a fin 2023 le total bilan s'eleve ainsi a 22,9 milliards de strategique reflechie dont les contours sont multi dinars en accroissement de "
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g14",
+    "question": "Quelle est la capitalisation boursière de la banque ?",
+    "ground_truth": "La capitalisation boursière est de 3 280,8 MD (contre 3 141,6 MD).",
+    "answer_snippet": "Capitalisation boursière (en MD) 3 280,8 3 141,6",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      87
+    ],
+    "reference_contexts": [
+      "lions de dinars 178,5 178,5 cours plus haut/ plus bas (en dinars) 99,990/85,2 89,95/ 57,80 cours de cloture (en dinars) 91,9 88,0 benefice consolide par action (en dinars) 10,045 8,751 p.e.r (cours de cloture / benefice consolide par action) 9,149 10,056 dividende par action (en dinars) 6,000 5,800 capitalisation boursiere (en md) 3 280,8 3 141,6"
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g15",
+    "question": "Quel est le total du bilan consolidé du groupe ?",
+    "ground_truth": "Le total du bilan consolidé est de 23,7 milliards de dinars.",
+    "answer_snippet": "total Bilan consolidé de 23,7 Milliards de dinars",
+    "expected_doc": "rapport_annuel_2023",
+    "expected_pages": [
+      8
+    ],
+    "reference_contexts": [
+      "8 - rapport annuel 2023 - mot du directeur general la charge du risque a baisse de 13,0% a 254,6md • un total bilan consolide de 23,7 milliards de dinars, (contre une hausse de +40,9% en 2022). en progression de 9,4% par rapport a 2022 ; compte tenu des elements precites, le resultat net • un resultat net consolide de 358,6md, en evolution de la banque a augmente de 31,8md ou +10,6% pour de 14,8% par rapport a 2022. atteindre 331,4md. ces realisatio"
+    ],
+    "lang": "fr",
+    "trap": false,
+    "validated": false
+  },
+  {
+    "id": "g16",
+    "question": "ما هي القيمة الجملية لمبنى دار المحامي ؟",
+    "ground_truth": "1.815.425,256 د.ت",
+    "answer_snippet": "1.815.425,256",
+    "expected_doc": "rf",
+    "expected_pages": [
+      17
+    ],
+    "reference_contexts": [
+      ":وتتمثل في : ت.د 1.815.425,256:مبنى دار المحامي 1 مبلغا قدره 2020/05/31 ت وهي نفس القيمة المسجلة في السنة الفارطة نظرا لعدم القيام بلغت القيمة الجملية لدار المحامي الى حدود.د 1.815.425,256 .باية اشغال او تحسينات على المبنى :ت.د 2.271.780,287 مبنى نادي سكرة 2 مبلغا قدره، 2020/05/31 ت مع التوضيح ان هذا المبلغ لم تطرا عليه تغييرات "
+    ],
+    "lang": "ar",
+    "trap": true,
+    "validated": false
+  },
+  {
+    "id": "g17",
+    "question": "ما هو مبلغ الأصول الجارية الأخرى ؟",
+    "ground_truth": "951.153,537 د.ت",
+    "answer_snippet": "951.153,537",
+    "expected_doc": "rf",
+    "expected_pages": [
+      19
+    ],
+    "reference_contexts": [
+      "ت.د 951.153,537 : الاصول الجارية االخرى :ت وتشتمل على.د665.708,805 :تسبقه على اشغال )1 ت مع العلم ان هذه التسبقة لم يقع عليها تغيير مقارنة بالسنة الفارطة.د 203.285,598 :داينون مختلفون )2 ت شااملت بنساابة كبيرة االعتمادات المالية الواجبة التسااديد للمحامين المتضااررين من جايحة.د 117.000,000 ت كورونا والتي بلغت ما ق"
+    ],
+    "lang": "ar",
+    "trap": true,
+    "validated": false
+  },
+  {
+    "id": "g18",
+    "question": "ما هو مبلغ أعباء الأعوان ؟",
+    "ground_truth": "1.032.920,033 د.ت",
+    "answer_snippet": "1.032.920,033",
+    "expected_doc": "rf",
+    "expected_pages": [
+      29
+    ],
+    "reference_contexts": [
+      "ت.د 2.448,601 :شراء مواد تنظيف )6 ت.د 1.032.920,033 :اعباء االعوان- 2 نتيجة الزيادة 6% بالمدير االداري والمالي للهيية هذا باالضاااااااافة الى دفع جانب من العطل السااااااانوية المصااادق عليها في اخر اشااهر الهيية السااابقة وايضااا ارتفاع المصاااريف الخاصااة ارتفعت اجور هاته السنة مقارنة بالسنة الماضية بنسبة قدرها .المدير المالي واالداري وبعدم تعويض ا"
+    ],
+    "lang": "ar",
+    "trap": true,
+    "validated": false
+  }
+]

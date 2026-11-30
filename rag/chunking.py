@@ -15,6 +15,8 @@ class Chunk:
     page: int
     chunk_index: int
     chunk_type: str    # "text" | "table"
+    lang: str = "unknown"
+    extraction_mode: str = "native"
 
 
 def split_words(text: str, size: int, overlap: int = 0) -> list[str]:
@@ -46,9 +48,29 @@ def build_chunks(
     for page in pages:
         for parent in split_words(page.text, parent_words, 0):
             for child in split_words(parent, child_words, overlap):
-                chunks.append(Chunk(child, parent, page.page, index, "text"))
+                chunks.append(
+                    Chunk(
+                        child,
+                        parent,
+                        page.page,
+                        index,
+                        "text",
+                        page.lang,
+                        page.extraction_mode,
+                    )
+                )
                 index += 1
         for table in page.tables:
-            chunks.append(Chunk(table, table, page.page, index, "table"))
+            chunks.append(
+                Chunk(
+                    table,
+                    table,
+                    page.page,
+                    index,
+                    "table",
+                    page.lang,
+                    page.extraction_mode,
+                )
+            )
             index += 1
     return chunks

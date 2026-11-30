@@ -1,21 +1,24 @@
-# Benchmark de chunking (livrable asynchrone Séance 3)
+# Benchmark retrieval
 
-**Objectif :** comparer deux tailles de chunk sur ~10 questions de test.
+**Objectif :** comparer dense, sparse/BM25, RRF et reranker sur les questions réellement évaluées.
 
-## Protocole
-1. Rédiger 10 questions dans `data/eval/questions.jsonl` (`question`, `expected_doc`, `expected_page`), en vérifiant à la main la bonne page.
-2. Ingérer deux fois le corpus :
-   ```bash
-   python scripts/ingest.py --child-words 128 --overlap 16 --collection bvmt_c128 --recreate
-   python scripts/ingest.py --child-words 256 --overlap 32 --collection bvmt_c256 --recreate
-   ```
-3. Mesurer : `python scripts/benchmark_chunking.py --collections bvmt_c128 bvmt_c256`
+**Corpus évalué :** bvmt_chunks
 
-## Résultats (à compléter avec les vrais chiffres)
-| Configuration | Hit@5 | MRR | Nb de points | Observations |
-| :--- | :-: | :-: | :-: | :--- |
-| Enfant 128 mots / overlap 16 | _ | _ | _ | |
-| Enfant 256 mots / overlap 32 | _ | _ | _ | |
+**Nombre de questions mesurées :** 15
 
-## Conclusion
-_Taille retenue et justification (précision vs contexte, impact sur les tableaux)._
+Ces résultats proviennent d'exécutions réelles.
+Les cellules « indisponible » ne représentent aucun chiffre estimé.
+
+## Résultats mesurés
+
+| Collection | Mode | Hit@1 | Hit@5 | MRR@5 | NDCG@5 | Latence moy. ms | P95 ms | État |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| bvmt_chunks | Dense | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 441.11 | 2958.44 | Mesuré |
+| bvmt_chunks | Sparse | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 1.02 | 7.08 | Mesuré |
+| bvmt_chunks | Hybrid RRF | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 196.78 | 223.65 | Mesuré |
+| bvmt_chunks | Hybrid Reranker | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 37626.40 | 66965.29 | Mesuré |
+
+## Interprétation
+
+Ne comparer que les configurations présentes dans cette table.
+Un mode marqué indisponible n'a pas été mesuré.
